@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.max_width {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto 0;
+}
+
+.green {
+    color: #45dbae;
+}
+
+.green_bac {
+    background-color: #45dbae;
+}
+
+.gap_10px {
+    gap: 10px;
+}
+
+.gap_20px {
+    gap: 20px;
+}
+
+.gap_30px {
+    gap: 30px;
+}
+
+.gap_40px {
+    gap: 40px;
+}
+
+.gap_50px {
+    gap: 50px;
+}
+
+.gap_60px {
+    gap: 60px;
+}
+
+.gap_70px {
+    gap: 70px;
+}
+
+
+/* Header */
+
+.header_logo img {
+    width: 150px;
+    cursor: pointer;
+}
+
+.header_nav>i,
+.header_nav>span,
+.header_nav>li {
+    font-size: 20px;
+    cursor: pointer;
+    list-style: none;
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: all .4s ease;
+}
+
+.header_nav>i:hover,
+.header_nav>span:hover,
+.header_nav>li:hover {
+    color: #058b62;
+}
+
+.header_button img {
+    width: 20px;
+    height: 25px;
+}
+
+.header_button,
+.btn {
+    background-color: transparent;
+    border: 1px solid #45dbae;
+    color: #45dbae;
+    border-radius: 30px;
+    padding: 8px 12px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: 700;
+
+    transition: all .3s ease;
+}
+
+.header_button:hover,
+.btn:hover {
+    background-color: #45dbae;
+    color: #fff;
+}
+
+.header_menu {
+    padding: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 1px solid #45dbae;
+    transition: all .4s ease;
+}
+
+.header_menu:hover {
+    background-color: transparent;
+    border: 1px solid #45dbae;
+    background-color: #45dbae;
+}
+
+
+.header_menu img {
+    width: 25px;
+    height: 25px;
+    transition: all .4s ease;
+}
+
+.header_menu img:hover {
+    transform: scale(1.1);
+}
+
+/* Home */
+.home {
+    height: 100vh;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.home_left {
+    max-width: 50%;
+}
+
+.home_title {
+    position: relative;
+    top: 0;
+    left: 5%;
+    margin-bottom: 30px;
+}
+
+.home_title::before {
+    content: '';
+    height: 35px;
+    width: 2.5px;
+    background-color: #45dbae;
+    position: absolute;
+    top: 0;
+    left: -5%;
+}
+
+.home_subtitle,
+.home_text>h3,
+ol>li {
+    line-height: 1.2;
+    font-weight: 100;
+    font-size: 16px;
+}
+
+.home_text:nth-last-child(2) {
+    margin-top: 20px;
+}
+
+.home_text ol>li {
+    margin-left: 20px;
+}
+
+.home_button {
+    padding: 12px 20px;
+    margin-top: 20px;
+}
+
+.home_right {
+    max-width: 50%;
+}
+
+.home_right img {
+    width: 270px;
+    height: 370px;
+}
