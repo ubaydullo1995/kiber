@@ -103,7 +103,11 @@
 }
 
 .header_menu {
-    padding: 15px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     border-radius: 50%;
     cursor: pointer;
     border: 1px solid #45dbae;
